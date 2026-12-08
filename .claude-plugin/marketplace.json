@@ -91,7 +91,7 @@
     {
       "name": "creappi",
       "source": "./plugins/creappi",
-      "description": "Créapp-i workflows: prepare a GitHub Epic and its mockups, deploy a Flutter app to testers, sync and publish shared rules, show the Android emulator (Mac only). Reads each project's .claude/creappi.json.",
+      "description": "Créapp-i workflows: prepare a GitHub Epic and its mockups, deploy a Flutter app to testers, sync and publish shared rules, show the Android emulator (Mac only), open the GitHub Project board. Reads each project's .claude/creappi.json.",
       "strict": true,
       "metadata": {
         "recommended": false

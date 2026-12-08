@@ -46,10 +46,28 @@ Un AVD demandé par l'utilisateur passe avant la config.
    (`curl -s -o /dev/null -w "%{http_code}" http://localhost:<port>/`).
    - Si le port ne répond pas `200`, démarrer le serveur en arrière-plan dans
      `<wsScrcpyDir>` avec `npm start`.
-3. **Ouvrir le flux vidéo** (`<udid>` : l'ID réel retourné par `adb devices`, par exemple
-   `emulator-5554`) : dans le navigateur intégré s'il est disponible, sinon avec
-   `open '<url>'` :
+3. **Construire l'adresse complète du flux** (`<udid>` : l'ID réel retourné par
+   `adb devices`, par exemple `emulator-5554`), toujours celle-ci, paramètres compris :
    `http://localhost:<port>/#!action=stream&udid=<udid>&player=webcodecs&ws=ws%3A%2F%2Flocalhost%3A<port>%2F%3Faction%3Dproxy-adb%26remote%3Dtcp%253A8886%26udid%3D<udid>&fitToScreen=true&captureKeyboard=true`
+   Jamais la page d'accueil de ws-scrcpy ni un lien de sa liste d'appareils : ils partent
+   avec le lecteur `mse`, sans ajustement à l'écran ni clavier capturé.
+4. **Ouvrir le flux dans le navigateur intégré de Claude Desktop**, comme le skill qui ouvre
+   Doop :
+   - Lire le skill `anthropic-skills:built-in-browser`, puis charger les outils
+     `Claude_Browser` en un seul appel ToolSearch (préfixe complet). Ne pas utiliser Claude in
+     Chrome sauf demande explicite.
+   - Lister les onglets. Si l'un pointe déjà sur `localhost:<port>`, le passer au premier plan
+     **et le faire naviguer vers l'adresse complète** (un onglet resté sur une autre adresse
+     garde son lecteur) ; sinon ouvrir l'adresse complète dans un nouvel onglet.
+   - Appeler `browser.show()`. Si le panneau reste masqué, le dire et donner le geste :
+     ouvrir la conversation dans Claude Desktop sur le Mac, puis Cmd+Shift+B ou l'icône globe.
+   - Session lancée par une autre (Remote Control depuis un fil de projet) et sans outils
+     `Claude_Browser` : ne rien ouvrir soi-même, rendre l'adresse complète à la session qui
+     l'a lancée, qui l'ouvre dans son navigateur intégré en suivant ces mêmes points.
+   - En dernier recours seulement (aucun navigateur intégré nulle part) : `open '<adresse>'`,
+     puis donner le lien.
+5. **Rendre compte en une ou deux phrases** : AVD, udid, port, ce qui a été démarré, et
+   l'onglet ouvert. Ne pas affirmer que l'utilisateur voit le panneau.
 
 ## Clavier dans l'onglet
 
