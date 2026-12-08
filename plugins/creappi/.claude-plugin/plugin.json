@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "creappi",
-  "version": "0.1.0",
-  "description": "Créapp-i workflows shared by every project: prepare a GitHub Epic, deploy a Flutter app to testers, sync and publish shared rules. Project values come from .claude/creappi.json.",
+  "version": "0.2.0",
+  "description": "Créapp-i workflows shared by every project: prepare a GitHub Epic, deploy a Flutter app to testers, sync and publish shared rules, show the Android emulator (Mac only). Project values come from .claude/creappi.json.",
   "author": {
     "name": "Alexandre Maillot",
     "url": "https://github.com/AlexandreMaillot"
@@ -11,7 +11,8 @@
     "./skills/prepare-epic",
     "./skills/deployer",
     "./skills/sync-rules",
-    "./skills/push-rules"
+    "./skills/push-rules",
+    "./skills/emulator"
   ],
   "keywords": [
     "epic",
@@ -19,6 +20,7 @@
     "deploy",
     "flutter",
     "testflight",
-    "app-distribution"
+    "app-distribution",
+    "emulator"
   ]
 }
