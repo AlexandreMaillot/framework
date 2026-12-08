@@ -30,9 +30,11 @@ A wave is the set of Stories that run at the same time.
 | Two Stories touch a same file or a same JSON sheet | They go in different waves, whatever their venue. |
 | Two Stories touch distinct files and independent JSON sheets | They share a wave: each `cloud` Story in its own session, each `local` Story in its own worktree. |
 
-## Command and model
+## Command
 
-| Venue | Command | Model |
-| --- | --- | --- |
-| `cloud`, `cloud + goldens` | `cloudCommand` with the Story number | the model of the cloud session |
-| `local` | `localCommand` with the Story number | the recommended model of the handover |
+| Venue | Command |
+| --- | --- |
+| `cloud`, `cloud + goldens` | `cloudCommand` with the Story number |
+| `local` | `localCommand` with the Story number |
+
+Models follow the routing the project sets (project instructions or `CLAUDE.md`); the handover recommends none.

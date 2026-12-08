@@ -11,6 +11,7 @@ A GitHub Epic issue number or title provided by the user.
 1. Ask the user for the GitHub Epic number when the request does not provide one.
 2. Fetch the Epic details and open issues via `gh issue view` and `gh issue list`.
    - Epic not found: report the missing issue and stop.
+   - Epic found: rename the current conversation `Epic #<N> · <short title>` ([conversation-names.md](../references/conversation-names.md)), and move the Epic to `Ready` ([board-columns.md](../references/board-columns.md)).
 3. Identify every Story belonging to the Epic by matching story references, parent links, or shared backlog documents.
 4. Map each Story against the project's `mockupMapping` file to determine impacted `.dc.html` files and data sheets.
 5. List each Story demand that a project rule file forbids, with the path of that rule.

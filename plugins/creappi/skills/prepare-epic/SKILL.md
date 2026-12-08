@@ -17,7 +17,7 @@ flowchart LR
   triage-epic -->|"epic missing"| stopped((stopped))
   sync-mockups -->|"revision requested"| sync-mockups
   sync-mockups --> handover-stories
-  handover-stories -->|"cloud Story in the first wave and a cloudLaunchSkill"| launch-cloud-stories
+  handover-stories -->|"cloud Story in the first wave and a launch path"| launch-cloud-stories
   handover-stories -->|"otherwise"| done((done))
   launch-cloud-stories --> launched((sessions launched))
   launch-cloud-stories -->|"preparation pull request not merged, or no Story chosen"| stopped
@@ -29,3 +29,6 @@ flowchart LR
 - Every project value (mockup folder, deviation log, code folders, canvas, checks, launch commands) comes from the `epic` block of `.claude/creappi.json`, described in [project-config.md](references/project-config.md). Read it first; a missing key the current step needs: name it and stop.
 - Announce any local `.dc.html` file write or GitHub issue edit before executing it.
 - Keep `mockupsDir` and `deviationLog` as the only files modified in the design documents.
+- Name every conversation this skill opens or runs in after its issue, `Epic #<N> · <short title>` or `Story #<N> · <short title>`: the issue title without its prefixes (`Epic`, `Story`, `Lot N ·`), cut to five words at most. See [conversation-names.md](references/conversation-names.md).
+- Move the Epic and its Stories across the project board as [board-columns.md](references/board-columns.md) says, in the step where the event happens.
+- Recommend no model: sub-agents and sessions follow the model routing the project sets (project instructions or `CLAUDE.md`).

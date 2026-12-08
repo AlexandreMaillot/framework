@@ -1,6 +1,6 @@
 # 03 - Handover Stories
 
-Update Story issue references on GitHub and output the ordered implementation plan, with the venue, the wave and the recommended model of each Story.
+Update Story issue references on GitHub and output the ordered implementation plan, with the venue and the wave of each Story.
 
 ## Input
 
@@ -20,8 +20,7 @@ The confirmed triage table and any synchronized `.dc.html` paths.
    - The list of synchronized `.dc.html` files.
    - The venue of each Story, with its reason in a few words.
    - The waves in order, each with its Stories and their execution commands.
-   - The recommended model for each phase of a `local` Story (`opus` for planning and deterministic core rules, `sonnet` for implementation, `haiku` for basic verified tasks).
-7. Read [launch-cloud-stories](04-launch-cloud-stories.md) when the first wave holds a `cloud` or `cloud + goldens` Story and the config names `cloudLaunchSkill`.
+7. Read [launch-cloud-stories](04-launch-cloud-stories.md) when the first wave holds a `cloud` or `cloud + goldens` Story and a launch path exists: a Claude project conversation, or `cloudLaunchSkill` in the config.
 
 ## Output
 

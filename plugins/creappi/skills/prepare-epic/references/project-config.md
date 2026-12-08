@@ -19,4 +19,4 @@
 | `localVerdict` | Full local check before a merge | no |
 | `localCommand` | Command that delivers a Story on the Mac, `<n>` for its number | yes |
 | `cloudCommand` | Command that delivers a Story in the cloud, `<n>` for its number | yes |
-| `cloudLaunchSkill` | Skill that launches cloud sessions; absent, the report lists the commands and launches nothing | no |
+| `cloudLaunchSkill` | Skill that launches cloud sessions outside a Claude project; in a Claude project the coordinator opens the conversations instead. Absent outside a project: the report lists the commands and launches nothing | no |
