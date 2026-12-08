@@ -6,6 +6,7 @@ Suivi du skill `creappi:demarrer-projet`. `[x]` fait, `[-]` sauté (raison), `[ 
 - [ ] gh connecté (ou glab pour GitLab)
 - [ ] marketplace des plugins pointée sur le fork
 - [ ] plugins AIDD et creappi installés et activés sur le compte claude.ai
+- [ ] serveur MCP Doop enregistré et authentifié (Mac)
 
 ## 2. Dépôt et tableau
 - [ ] infos du projet (nom, client, forge, propriétaire, plateformes, type)
