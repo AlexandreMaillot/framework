@@ -15,7 +15,7 @@
 - Les Stories d'une même vague tournent en même temps : une session cloud par Story `cloud`, un worktree par Story `local`.
 - Une vague ne se lance qu'après la fusion des pull requests de la précédente.
 - Colonnes du tableau : {{board_status}}
-- `cloud + goldens` : sur le Mac, avant la fusion, jouer `{{goldens_command}}` sur la branche de la pull request ; une image nouvelle ou changée se régénère, se vérifie à l'œil et se commite sur la branche.
+- `cloud + goldens` : la session joue elle-même `{{goldens_command}}` dans le cloud, régénère et commite une image nouvelle ou changée, et poste le résultat en commentaire de sa pull request. Rien n'est rejoué sur le Mac ; les images changées se vérifient à l'œil dans la pull request avant la fusion.
 - `blocked` : la Story attend la réponse à sa question, puis reprend la table des lieux.
 
 ## 3. Prochaine commande à copier-coller

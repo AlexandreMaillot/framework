@@ -20,7 +20,7 @@ The handover report: the first wave, its `cloud` and `cloud + goldens` Stories, 
 4. Move each launched Story, and the Epic on its first launched Story, to `In progress` ([board-columns.md](../references/board-columns.md)).
 5. Report the launches:
    - Per Story, its conversation name and link (with its `claude --teleport` command when `cloudLaunchSkill` launched it), or the reason it did not start.
-   - The `cloud + goldens` Stories whose goldens stay to play on the Mac.
+   - The `cloud + goldens` Stories, whose pull request will carry the goldens result and the changed images to check by eye.
    - The next wave, to launch once the pull requests of this one are merged.
 
 ## Output

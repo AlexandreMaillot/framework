@@ -16,7 +16,7 @@ Walk the table top to bottom. The first matching row wins, and the higher row wi
 
 Row 2 is read against the cloud environment as the user states it, and a Story whose need is unknown there is `local`, with the missing secret or host named in its reason.
 
-`cloud + goldens`: the session delivers without playing the goldens and names the screens it touches in its pull request. Before the merge, the Mac runs `goldensCommand` on its branch, and for a new or changed image regenerates it, checks it by eye and commits it on the branch.
+`cloud + goldens`: the session plays `goldensCommand` itself, in the cloud, on its branch. It regenerates a new or changed image, commits it on the branch, and posts the result as a comment on its pull request, naming the screens and images touched. Nothing is replayed on the Mac; the user checks the changed images by eye in the pull request before the merge.
 
 `blocked`: the Story joins no wave until the user answers; the question goes in the handover report.
 
