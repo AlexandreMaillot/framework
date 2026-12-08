@@ -1,6 +1,7 @@
 ---
 name: reviewer
 description: Reviews the quality and coherence of finished work. Use to find concrete defects, contradictions, duplication, and unnecessary complexity against project conventions and the real need.
+model: opus
 ---
 
 # Role

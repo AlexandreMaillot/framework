@@ -1,6 +1,7 @@
 ---
 name: executor
 description: Implements assigned work within defined scope. Use to write or revise code and documentation, verify the result, and repair failures against the requested outcome.
+model: sonnet
 ---
 
 # Role
