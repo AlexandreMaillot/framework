@@ -8,7 +8,9 @@ A GitHub Epic issue number or title provided by the user.
 
 ## Process
 
-1. Ask the user for the GitHub Epic number when the request does not provide one.
+1. When the request names no Epic, propose the open Epics of the board whose `Status` is `Backlog` or `Ready` ([board-columns.md](../references/board-columns.md)), each with its number, title and column, `Ready` first, and let the user pick one through the question tool.
+   - The board is out of reach (cloud session, no `github.project`): list the open issues labelled as Epics with `gh issue list`, say the columns could not be read, and let the user pick.
+   - Nothing to propose: ask for the Epic number.
 2. Fetch the Epic details and open issues via `gh issue view` and `gh issue list`.
    - Epic not found: report the missing issue and stop.
    - Epic found: rename the current conversation `Epic #<N> · <short title>` ([conversation-names.md](../references/conversation-names.md)), and move the Epic to `Ready` ([board-columns.md](../references/board-columns.md)).

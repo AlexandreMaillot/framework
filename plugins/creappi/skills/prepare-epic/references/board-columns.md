@@ -4,6 +4,7 @@ The project board (`github.project` of `.claude/creappi.json`) has a single-sele
 
 | Event in this skill | Move |
 | --- | --- |
+| No Epic named | read only: propose the Epics in `Backlog` or `Ready` |
 | The Epic is found at triage | Epic → `Ready`, unless already further |
 | A Story is launched (cloud conversation or local worktree) | that Story → `In progress` |
 | The first Story of the Epic is launched | Epic → `In progress` |
@@ -21,6 +22,7 @@ gh issue view <n> --json projectItems                                # item of t
 gh project item-edit --project-id <board id> --id <item id> \
   --field-id <Status field id> --single-select-option-id <option id>
 gh issue view <n> --json projectItems                                # check
+gh project item-list <number> --owner <owner> --format json --limit 500  # items and their Status, to propose Epics
 ```
 
 A column missing from the board: say so and create nothing.
