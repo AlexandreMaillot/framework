@@ -14,6 +14,7 @@ lisent.
 | `rules.repo` | dépôt des règles partagées | `AlexandreMaillot/rules` |
 | `rules.branch` | branche des règles | `main` |
 | `rules.projectMarkers` | mots propres au projet, séparés par `\|` | `kaz|mobil` |
+| `rules.excluded` | règles partagées écartées du projet, tenues par `sync-rules` (chemin → raison) | `{ "03-frameworks-and-libraries/3-react.md": { "reason": "…", "by": "proof" } }` |
 
 Exemple :
 
