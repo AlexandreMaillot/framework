@@ -8,6 +8,8 @@ Où lancer le travail : tout se lance dans le cloud, chaque session sur sa propr
 
 Enchaîner les Stories : quand une Story d'un Epic est fusionnée, lancer la Story suivante de l'Epic dans le même fil, dans le cloud, sans demander s'il faut la lancer ni où. L'ordre est celui donné pour l'Epic ; si l'ordre reste à décider entre deux Stories, poser cette seule question. Les questions de cadrage qui changent ce qui est construit restent posées à part, en cartes de décision, option recommandée en premier, et le fil attend la réponse pour la partie concernée.
 
+Maquettes : toute maquette ou planche (nouvel écran, écran revu, animation à fixer) se fait dans Doop, sur le Mac de <prénom>, jamais par un prompt pour un outil de design à lui faire coller. Ne jamais marquer une frame approuvée sans sa demande.
+
 Modèles des agents AIDD, par rôle : à chaque lancement d'un sous-agent du plugin aidd-orchestrator, passer explicitement le modèle suivant. executor : sonnet. explorer : haiku. reviewer : opus. validator : sonnet. Cette répartition vaut aussi quand un skill AIDD (par exemple 01-sdlc) lance ces agents.
 
 Afficher le modèle : dans la liste d'étapes du fil, chaque étape confiée à un sous-agent nomme l'agent et le modèle réellement passé au lancement, par exemple « Revue de ces deux ajouts (reviewer, opus) ». Une étape faite par la session elle-même nomme le modèle de la session.
