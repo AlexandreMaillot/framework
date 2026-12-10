@@ -27,6 +27,7 @@ Suivi du skill `creappi:demarrer-projet`. `[x]` fait, `[-]` sauté (raison), `[ 
 - [ ] accueil AIDD (00-onboard)
 - [ ] architecture (01-bootstrap, INSTALL.md)
 - [ ] mémoire du projet (02-project-memory, CLAUDE.md)
+- [ ] sections mémoire du CLAUDE.md (où écrire ce qu'on apprend, index de `internal/`)
 
 ## 5. Socle technique (hors de ce skill)
 - [ ] socle technique lancé avec son skill dédié

@@ -17,9 +17,13 @@ Lancer dans l'ordre, chacun jusqu'à son propre accord :
 2. `aidd-context:01-bootstrap` : architecture et stack validées dans `INSTALL.md`.
    Le socle technique lui-même (création de l'app, CI, etc.) n'est pas fait ici.
 3. `aidd-context:02-project-memory` : mémoire `aidd_docs/memory/` et `CLAUDE.md`.
+   Ajouter ensuite au `CLAUDE.md` les sections « Où écrire ce qu'on apprend » et
+   « Mémoire détaillée (à lire à la demande) » de
+   [claude-md-memoire.md](../assets/claude-md-memoire.md), index vide : sans elles, chaque
+   Story allonge `CLAUDE.md`, chargé à chaque session.
 
 Rappeler la règle de fin de Story : chaque Story se termine par `aidd-context:10-learn`,
-commité dans sa PR ou une petite PR de mémoire.
+commité dans sa PR ou une petite PR de mémoire, et n'écrit jamais dans `CLAUDE.md`.
 
 ## 3. Socle technique
 

@@ -31,4 +31,5 @@ flowchart LR
 - Keep `mockupsDir` and `deviationLog` as the only files modified in the design documents.
 - Name every conversation this skill opens or runs in after its issue, `Epic #<N> · <short title>` or `Story #<N> · <short title>`: the issue title without its prefixes (`Epic`, `Story`, `Lot N ·`), cut to five words at most. See [conversation-names.md](references/conversation-names.md).
 - Move the Epic and its Stories across the project board as [board-columns.md](references/board-columns.md) says, in the step where the event happens.
+- Make every Story brief say that the Story writes nothing to `CLAUDE.md` and records what it learns in the project memory file of its topic (`aidd_docs/memory/` or `aidd_docs/memory/internal/<topic>.md`).
 - Recommend no model: sub-agents and sessions follow the model routing the project sets (project instructions or `CLAUDE.md`).

@@ -14,7 +14,7 @@ Modèles des agents AIDD, par rôle : à chaque lancement d'un sous-agent du plu
 
 Afficher le modèle : dans la liste d'étapes du fil, chaque étape confiée à un sous-agent nomme l'agent et le modèle réellement passé au lancement, par exemple « Revue de ces deux ajouts (reviewer, opus) ». Une étape faite par la session elle-même nomme le modèle de la session.
 
-Mémoire : aidd_docs/memory/ dans le dépôt fait foi pour tout ce qui touche au code et à la méthode (architecture, conventions, leçons, décisions). Chaque session termine sa Story par le learn de l'AIDD (aidd-context:10-learn) et commite ce qu'il écrit, dans la PR de la Story ou dans une petite PR de mémoire : une leçon non commitée est perdue avec la session cloud. La mémoire du projet Claude ne garde que la coordination (où lancer le travail, préférences de fonctionnement, état des fils) et renvoie vers aidd_docs/ au lieu de le recopier.
+Mémoire : aidd_docs/memory/ dans le dépôt fait foi pour tout ce qui touche au code et à la méthode (architecture, conventions, leçons, décisions). Chaque session termine sa Story par le learn de l'AIDD (aidd-context:10-learn) et commite ce qu'il écrit, dans la PR de la Story ou dans une petite PR de mémoire : une leçon non commitée est perdue avec la session cloud. Une Story n'écrit jamais dans CLAUDE.md ; le learn écrit dans aidd_docs/memory/ ou internal/<sujet>.md, indexé dans CLAUDE.md. La mémoire du projet Claude ne garde que la coordination (où lancer le travail, préférences de fonctionnement, état des fils) et renvoie vers aidd_docs/ au lieu de le recopier.
 ---
 
 Projet GitLab : remplacer le premier paragraphe par « Le dépôt est sur GitLab : une session
